@@ -1,7 +1,7 @@
 {
   "name": "framework-cli",
   "description": "Reusable harness of agent skills: stressing (structured questionnaire before non-trivial work) and write-me (technical README generation).",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": { "name": "tthuna" },
   "repository": "https://github.com/tthuna/framework-cli",
   "skills": "./skills"
