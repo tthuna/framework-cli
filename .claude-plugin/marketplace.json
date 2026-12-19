@@ -1,0 +1,11 @@
+{
+  "name": "framework-cli",
+  "owner": { "name": "tthuna" },
+  "plugins": [
+    {
+      "name": "framework-cli",
+      "source": "./",
+      "description": "Reusable harness of agent skills: stressing and write-me."
+    }
+  ]
+}
