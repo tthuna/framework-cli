@@ -1,0 +1,8 @@
+{
+  "name": "web-artist",
+  "description": "Règles d'exigence visuelle pour le front-end : waving (chaque changement d'état est animé, fondu ou cubique).",
+  "version": "0.1.0",
+  "author": { "name": "tthuna" },
+  "repository": "https://github.com/tthuna/framework-cli",
+  "skills": "./skills"
+}

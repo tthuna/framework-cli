@@ -1,11 +1,18 @@
 {
   "name": "framework-cli",
-  "owner": { "name": "tthuna" },
+  "owner": {
+    "name": "tthuna"
+  },
   "plugins": [
     {
       "name": "framework-cli",
       "source": "./",
-      "description": "Reusable harness of agent skills: stressing and write-me."
+      "description": "Reusable harness of agent skills: stressing, write-me and spec-and-delegate (+ implementer subagent)."
+    },
+    {
+      "name": "web-artist",
+      "source": "./web-artist",
+      "description": "Front-end visual rules: waving (every state change is animated, fade or cubic)."
     }
   ]
 }
