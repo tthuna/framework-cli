@@ -1,9 +1,9 @@
 ---
-name: technical-readme
+name: write-me
 description: Create polished, detailed, GitHub-ready README.md files for software projects. Use when asked to write, generate, improve, or restructure a project's README.
 ---
 
-# Technical README Skill
+# Write me skill
 
 ## Purpose
 
