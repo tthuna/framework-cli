@@ -1,7 +1,7 @@
 {
   "name": "framework-cli",
   "description": "Reusable harness of agent skills: stressing (structured questionnaire before non-trivial work), write-me (technical README generation), spec-and-delegate (spec then delegate to the implementer subagent), copie-style (learn a person's writing style and write in it).",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "author": {
     "name": "tthuna"
   },
