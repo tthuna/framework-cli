@@ -1,6 +1,6 @@
 ---
 name: implementer
-description: Exécute à la lettre une spec verrouillée (objectif, liste fermée de fichiers, contraintes, commande de vérification) produite par le skill spec-and-delegate. Pour l'implémentation pure de specs déjà validées, jamais pour concevoir ou décider.
+description: Exécute à la lettre une spec verrouillée (objectif, liste fermée de fichiers, contraintes, commande de vérification) produite par le skill deleg. Pour l'implémentation pure de specs déjà validées, jamais pour concevoir ou décider.
 # Pour basculer sur DeepSeek : remplace "sonnet" par l'ID du modèle exposé par ta passerelle
 # (ex. model: deepseek-chat), ou garde "sonnet" et fais pointer l'alias via
 # ANTHROPIC_DEFAULT_SONNET_MODEL dans settings.json > env.

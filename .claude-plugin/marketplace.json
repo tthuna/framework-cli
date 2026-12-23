@@ -7,7 +7,7 @@
     {
       "name": "framework-cli",
       "source": "./",
-      "description": "Reusable harness of agent skills: stressing, write-me, spec-and-delegate (+ implementer subagent) and copie-style."
+      "description": "Reusable harness of agent skills: stressing, write-me and deleg (+ implementer subagent)."
     },
     {
       "name": "web-artist",
